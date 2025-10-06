@@ -1,0 +1,422 @@
+{
+    "pikmin_01": {
+        "verts": [
+            [
+                -6.0,
+                6.0,
+                6.0
+            ],
+            [
+                6.0,
+                6.0,
+                6.0
+            ],
+            [
+                -6.0,
+                6.0,
+                -6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_02": {
+        "verts": [
+            [
+                6.0,
+                6.0,
+                6.0
+            ],
+            [
+                -6.0,
+                6.0,
+                -6.0
+            ],
+            [
+                6.0,
+                6.0,
+                -6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_03": {
+        "verts": [
+            [
+                6.0,
+                6.0,
+                6.0
+            ],
+            [
+                6.0,
+                6.0,
+                -6.0
+            ],
+            [
+                6.0,
+                -6.0,
+                6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_04": {
+        "verts": [
+            [
+                6.0,
+                6.0,
+                -6.0
+            ],
+            [
+                6.0,
+                -6.0,
+                6.0
+            ],
+            [
+                6.0,
+                -6.0,
+                -6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_05": {
+        "verts": [
+            [
+                -6.0,
+                -6.0,
+                6.0
+            ],
+            [
+                -6.0,
+                -6.0,
+                -6.0
+            ],
+            [
+                -6.0,
+                6.0,
+                6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_06": {
+        "verts": [
+            [
+                -6.0,
+                6.0,
+                6.0
+            ],
+            [
+                -6.0,
+                6.0,
+                -6.0
+            ],
+            [
+                -6.0,
+                -6.0,
+                -6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_07": {
+        "verts": [
+            [
+                6.0,
+                -6.0,
+                6.0
+            ],
+            [
+                -6.0,
+                -6.0,
+                6.0
+            ],
+            [
+                6.0,
+                -6.0,
+                -6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_08": {
+        "verts": [
+            [
+                -6.0,
+                -6.0,
+                6.0
+            ],
+            [
+                -6.0,
+                -6.0,
+                -6.0
+            ],
+            [
+                6.0,
+                -6.0,
+                -6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_09": {
+        "verts": [
+            [
+                6.0,
+                -6.0,
+                6.0
+            ],
+            [
+                -6.0,
+                -6.0,
+                6.0
+            ],
+            [
+                -6.0,
+                6.0,
+                6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_10": {
+        "verts": [
+            [
+                -6.0,
+                6.0,
+                6.0
+            ],
+            [
+                6.0,
+                6.0,
+                6.0
+            ],
+            [
+                6.0,
+                -6.0,
+                6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_11": {
+        "verts": [
+            [
+                -6.0,
+                6.0,
+                -6.0
+            ],
+            [
+                6.0,
+                6.0,
+                -6.0
+            ],
+            [
+                -6.0,
+                -6.0,
+                -6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    },
+    "pikmin_12": {
+        "verts": [
+            [
+                -6.0,
+                -6.0,
+                -6.0
+            ],
+            [
+                6.0,
+                -6.0,
+                -6.0
+            ],
+            [
+                6.0,
+                6.0,
+                -6.0
+            ]
+        ],
+        "texture": "good god another cube/bricks.png",
+        "textVets": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "materials": 0.2
+    }
+}
